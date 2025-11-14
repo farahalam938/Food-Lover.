@@ -1,0 +1,113 @@
+@media  screen and (max-width: 992px) {
+    body{
+        overflow-x: hidden;
+    }
+}
+
+@media  screen and (max-width: 600px) {  
+    #navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+nav ul {
+    display: flex;
+   justify-content: center;
+   align-items: center;
+   padding-left: 30px;
+
+}
+nav ul li a {
+    padding: 15px 20px;
+    font-weight: 300;
+}
+#about {
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5rem 0; 
+    flex-direction: column; 
+}
+#about .about-content {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+#offers {
+    padding: 5rem 0;
+    background: url("./imgs/offers/offer-background.jpg") center center/cover fixed;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+#offers .offers-items {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+.menu-content{
+    display: flex; 
+    /* justify-content: center; 
+    align-items: center; */
+    flex-direction: column; 
+}
+#daytime .daytime-items { 
+    display: flex; 
+    justify-content: space-evenly; 
+    align-items: center; 
+    height: 100vh;
+    flex-direction: column; 
+} 
+#gallery .img-gallery { 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    flex-wrap: nowrap; 
+    flex-direction: column;
+} 
+#contact .contact-content { 
+    display: flex; 
+    justify-content: space-evenly; 
+    align-items: center; 
+    flex-direction: column;
+} 
+#about img {
+    max-width: 450px;
+    display: none;
+}
+.row1 img{
+    width: 70px; 
+    height: 80px;
+     margin-right: 20px; 
+    border-radius: 50%;  
+}
+.row2 img{
+     width: 70px; 
+    height: 80px;
+     margin-right: 20px; 
+    border-radius: 50%; 
+}
+header .content h1 {
+    font-size: 25px;
+    color: #fff;
+}
+#daytime .daytime-items { 
+        display: block; 
+        height: auto; 
+        padding: 30px 0; 
+    } 
+    #daytime .daytime-items .daytime-item { 
+        margin-top: 20px; 
+    } 
+    #contact .contact-info, 
+    form { 
+        width: 80%; 
+    } 
+
+}
+
+
